@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M3 Collection - Premium Menswear</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">M3 Collection</div>
+            <div class="nav-menu">
+                <a href="#home">Home</a>
+                <a href="#products">Collections</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Style That Speaks Before You Do</h1>
+            <p>Premium Menswear for Every Vibe</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('products').scrollIntoView({behavior: 'smooth'})">Explore Collections</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get In Touch</button>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Our Collections</h2>
+            <p class="section-subtitle">Discover Premium Menswear for Every Occasion</p>
+            
+            <div class="products-grid">
+                <!-- Casual -->
+                <div class="product-card">
+                    <div class="product-image casual-img">
+                        <i class="fas fa-shirt"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Casual Wear</h3>
+                        <p>Comfortable and stylish everyday wear. T-shirts, casual shirts, and relaxed fits perfect for your daily vibe.</p>
+                        <ul>
+                            <li>Premium Cotton Blend</li>
+                            <li>Comfortable Fit</li>
+                            <li>Modern Designs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Formal -->
+                <div class="product-card">
+                    <div class="product-image formal-img">
+                        <i class="fas fa-vest"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Formal Wear</h3>
+                        <p>Elegant and professional collection for business and formal occasions. Suits, blazers, and dress shirts.</p>
+                        <ul>
+                            <li>Premium Fabric</li>
+                            <li>Professional Cut</li>
+                            <li>Classic Styles</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Ethnic -->
+                <div class="product-card">
+                    <div class="product-image ethnic-img">
+                        <i class="fas fa-person"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Ethnic Wear</h3>
+                        <p>Traditional and cultural menswear. Kurtas, sherwanis, and ethnic designs for festivals and celebrations.</p>
+                        <ul>
+                            <li>Traditional Patterns</li>
+                            <li>Rich Fabrics</li>
+                            <li>Festive Designs</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Party -->
+                <div class="product-card">
+                    <div class="product-image party-img">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Party Wear</h3>
+                        <p>Stand out at every celebration. Trendy outfits, stylish jackets, and premium party collection.</p>
+                        <ul>
+                            <li>Trendy Designs</li>
+                            <li>Premium Quality</li>
+                            <li>Eye-Catching Styles</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>About M3 Collection</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Welcome to M3 Collection</h3>
+                    <p>We are a premium menswear boutique dedicated to bringing you the finest collection of clothing for every occasion. Our mission is to help you express your unique style through quality fabrics, modern designs, and impeccable craftsmanship.</p>
+                    <p>Whether you're looking for casual comfort, professional elegance, traditional charm, or party panache, M3 Collection has something special for you.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Premium Quality</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Trendy Designs</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Expert Staff</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Best Prices</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-store"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p class="section-subtitle">Visit us or connect online</p>
+            
+            <div class="contact-content">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <h3>Visit Us</h3>
+                        <p>Shop Number 3<br>Murtaza Avenue<br>Opp Burhani Cycles<br>Ukardi Road, Godi Road<br>Dahod 389151</p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-phone"></i>
+                        <h3>Call Us</h3>
+                        <p><a href="tel:+918866579188">+91 88665 79188</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-message"></i>
+                        <h3>WhatsApp</h3>
+                        <p><a href="https://wa.me/918866579188" target="_blank">Chat with us on WhatsApp</a></p>
+                    </div>
+
+                    <div class="info-card">
+                        <i class="fas fa-instagram"></i>
+                        <h3>Follow Us</h3>
+                        <p><a href="https://www.instagram.com/m3_collection_dahod/" target="_blank">@m3_collection_dahod</a></p>
+                    </div>
+                </div>
+
+                <!-- Map -->
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3676.8517521892503!2d74.24657!3d22.251433!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39526f9d9d9d9d9d%3A0x0!2sDahod%2C%20Madhya%20Pradesh%20389151!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>M3 Collection</h4>
+                    <p>Premium menswear for every vibe</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Collections</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/m3_collection_dahod/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/918866579188" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 M3 Collection. All rights reserved. | Premium Menswear Store in Dahod</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
